@@ -17,6 +17,9 @@ https://github.com/henriqueeloi/SocioTorcedorCampanhas/blob/master/respostas.doc
 
 Api para cadastramento de sócio torcedor:
 
+## Link repositório
+
+https://github.com/henriqueeloi/socioTorcedor.git
 ## Como executar
 
 Usando o mavem utilize os comandos abaixo:   
