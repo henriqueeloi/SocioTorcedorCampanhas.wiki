@@ -8,6 +8,8 @@ Para a criação destes projetos foi utilizado as seguintes tecnologias:
 - Spring Data JPA
 - H2 - banco em memória
 
+**Obs: Execute os projetos na sequencia definida ab abaixo:**
+
 Segue link repostas dos questionamentos:
 https://github.com/henriqueeloi/SocioTorcedorCampanhas/blob/master/respostas.doc
 
@@ -33,7 +35,7 @@ Link Postman:
 <a href="https://documenter.getpostman.com/view/575057/collection/77o1zvE"> Colletion Sócio Tocedor
 </a>
 
-### Listar Clubes Existes 
+### Listar Clubes 
 GET /clubes/ HTTP/1.1  
 Host: localhost:8090  
 Content-Type: application/json
@@ -47,55 +49,33 @@ Content-Type: application/json
   "nome":"Corinthians"
 }
 
-### Retorna todos os planetas
-GET /planets/ HTTP/1.1  
-Host: localhost:8080  
-
-### Retorna um planeta
-GET /planets/{name}
-Host: localhost:8080  
-
-### Inclui uma nova sonda em um planeta
-POST /planets/Marte/sondas/sonda1 HTTP/1.1  
-Host: localhost:8080  
+### Retorna um clube
+GET /planets/{id}
+Host: localhost:8090  
 Content-Type: application/json  
 
-{  
-  "direction": "NORTH",  
-  "coordinate": {  
-    "x": 1,  
-    "y": 2  
-  }  
+### Incluir um novo cliente 
+POST /clientes/ HTTP/1.1  
+Host: localhost:8090  
+Content-Type: application/json
+
+{
+  "nomeCompleto":"Henrique Eloi",
+  "email":"henrique@gmail.com",
+  "dataNascimento":"1980-10-01",
+  "timeCoracao":  {
+    "id":"1"
+  }
 }
 
-### Retorna uma sonda
-GET /sondas/sonda1 HTTP/1.1  
-Host: localhost:8080  
+### Retornar um clube 
+GET /clientes/{1} HTTP/1.1  
+Host: localhost:8090  
+Content-Type: application/json
 
-### Exclui uma Sonda
-DELETE /sondas/{name} HTTP/1.1  
-Host: localhost:8080  
-
-### Exclui um planeta
-DELETE /planets/{name}  
-Host: localhost:8080  
-
-### Enviar instrucoes
-POST /sondas/sonda1/instructions HTTP/1.1  
-Host: localhost:8080  
-Content-Type: application/json  
-
-[  
-  "LEFT",  
-  "MOVE",  
-  "LEFT",  
-  "MOVE",  
-  "LEFT",  
-  "MOVE",  
-  "LEFT",  
-  "MOVE",  
-  "MOVE"  
-]
-
+### Retornar todas as Campanhas associadas ao Cliente
+GET /clientes/{1}/campanhas HTTP/1.1  
+Host: localhost:8090
+Content-Type: application/json
 
 
