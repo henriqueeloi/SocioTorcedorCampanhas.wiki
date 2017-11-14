@@ -9,3 +9,5 @@
 1) Execute o projeto de sócio torcedor
 2) Execute o projeto de campanhas
 
+### Segue link repostas dos questionamentos:
+https://github.com/henriqueeloi/SocioTorcedorCampanhas/blob/master/respostas.doc
