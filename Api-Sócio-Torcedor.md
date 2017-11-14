@@ -8,11 +8,6 @@ Para a criação destes projetos foi utilizado as seguintes tecnologias:
 - Spring Data JPA
 - H2 - banco em memória
 
-**Obs: Execute os projetos na sequencia definida ab abaixo:**
-
-Segue link repostas dos questionamentos:
-https://github.com/henriqueeloi/SocioTorcedorCampanhas/blob/master/respostas.doc
-
 ## Link repositório
 
 https://github.com/henriqueeloi/socioTorcedor.git
